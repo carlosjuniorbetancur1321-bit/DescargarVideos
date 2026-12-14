@@ -1,0 +1,33 @@
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.video-preview {
+  background-image:
+    radial-gradient(circle at center, rgba(37, 99, 235, 0.12), transparent 65%);
+}
+
+.format-card {
+  min-height: 155px;
+}
+
+.selected-format {
+  box-shadow: 0 0 25px rgba(37, 99, 235, 0.10);
+}
+
+iframe {
+  border: none;
+}
+
+button,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 3px;
+}
